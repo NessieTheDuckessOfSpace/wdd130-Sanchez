@@ -21,6 +21,10 @@ nav li a{
     text-decoration: none;
     font-family: "Open Sans", Helvetica, sans-serif;
 }
+nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
 p{
     font-family: "Open Sans", Helvetica, sans-serif;
     color: var(--charcoal-blue)
