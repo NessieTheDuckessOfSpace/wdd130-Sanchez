@@ -15,15 +15,30 @@
 a{
     text-decoration: none;
 }
-
-nav li a{
+nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+nav a{
     color: var(--verdigris);
     text-decoration: none;
     font-family: "Open Sans", Helvetica, sans-serif;
+
 }
-nav{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+#home{
+    grid-column: 2/3;
+}
+#menu{
+    grid-column: 3/4;
+}
+#about{
+    grid-column: 4/5;
+}
+#logo{
+    grid-column: 1/2;
+    border-radius: 50%;
+    border: 2px solid white;
 }
 p{
     font-family: "Open Sans", Helvetica, sans-serif;
@@ -36,6 +51,8 @@ h2{
 footer{
     font-family: Poppins, Helvetica, sans-serif;
     color: var(--verdigris);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 }
 #info li{
     font-family: "Open Sans", Helvetica, sans-serif;
@@ -48,3 +65,16 @@ body{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
 }
+button{
+    border: 2px solid var(--charcoal-blue);
+    background-color: var(--verdigris);
+    color: var(--sandy-brown);
+}
+
+
+
+
+/*end home page CSS*/
+
+
+/*end Menu Page CSS*/
