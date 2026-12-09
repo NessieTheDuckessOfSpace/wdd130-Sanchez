@@ -69,12 +69,15 @@ button{
     border: 2px solid var(--charcoal-blue);
     background-color: var(--verdigris);
     color: var(--sandy-brown);
+    padding: 5px;
 }
-
-
-
-
-/*end home page CSS*/
-
-
-/*end Menu Page CSS*/
+button a{
+    color: var(--sandy-brown);
+}
+#hero_banner{
+    background-color: var(--verdigris);
+}
+.feature_img{
+    border: 3px solid var(--verdigris);
+    border-radius: 50%;
+}
